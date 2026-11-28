@@ -1,0 +1,25 @@
+{
+  "name": "technical-docs-skills",
+  "displayName": "Technical Docs Skills",
+  "version": "0.1.0",
+  "description": "Agent Skills for developer documentation: README writing and scoring, Markdown link and anchor checks, API reference from Python docstrings and OpenAPI, Keep a Changelog lint and releases, architecture decision records, prose style lint, Diataxis page structure and code sample testing.",
+  "author": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "homepage": "https://github.com/saizul/technical-docs-skills",
+  "repository": "https://github.com/saizul/technical-docs-skills",
+  "license": "MIT",
+  "keywords": [
+    "documentation",
+    "technical-writing",
+    "readme",
+    "markdown",
+    "link-checker",
+    "changelog",
+    "keep-a-changelog",
+    "adr",
+    "openapi",
+    "diataxis"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "technical-docs-skills",
+  "description": "Agent Skills for writing and maintaining developer documentation.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "plugins": [
+    {
+      "name": "technical-docs-skills",
+      "source": "./",
+      "description": "README writing and scoring, offline link checking, API reference from docstrings and OpenAPI, Keep a Changelog lint and releases, ADRs, prose style lint, Diataxis structure and code sample testing.",
+      "category": "documentation",
+      "tags": [
+        "documentation",
+        "docs",
+        "readme",
+        "markdown",
+        "changelog",
+        "adr",
+        "openapi",
+        "diataxis",
+        "technical-writing"
+      ],
+      "skills": [
+        "./skills/readme-writer",
+        "./skills/docs-link-checker",
+        "./skills/api-reference-generator",
+        "./skills/changelog-keeper",
+        "./skills/architecture-decision-records",
+        "./skills/docs-style-lint",
+        "./skills/diataxis-docs",
+        "./skills/code-sample-tester"
+      ]
+    }
+  ]
+}

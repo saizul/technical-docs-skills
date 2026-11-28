@@ -1,0 +1,10 @@
+{
+  "max_words": 28,
+  "disable": ["filler-word"],
+  "enable": ["future-tense"],
+  "terms": {
+    "click on": "click",
+    "log into": "sign in to",
+    "the cloud console": "the Example Console"
+  }
+}
